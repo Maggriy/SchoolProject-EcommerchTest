@@ -1,0 +1,125 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap');
+
+.title{
+    font-family: "Poppins";
+    font-size: 25px;
+    color: rgb(19, 19, 19);
+    font-weight: bolder;
+    font-variant: small-caps;
+    background-color: #424242;
+    border-radius: 25px;
+    padding-left: 25px;
+    
+}
+
+.box{
+    height: 1000px;
+    width: 75%;
+    background: linear-gradient(rgba(255,0,0,0),rgb(255, 255, 255),#dadada);
+    border-radius: 25px;
+    margin-left: -450px;
+    
+}
+.img   {
+    padding: 20px;
+
+}
+.line1{
+    border-color: black;
+    width: 80%;
+    
+}
+.haha{
+    background-color: rgb(255, 255, 255);
+    width: 5px;
+    height: 75px;
+    margin: -100px 0px 0px 400px;
+    align-items: center;
+}
+
+.box2{
+    height: 1000px;
+    width: 22%;
+    background: linear-gradient(rgba(255,0,0,0),rgb(255, 255, 255),#dadada);
+    border-radius: 25px;
+    margin: -1000px 0px 0px 77%;
+
+
+
+
+}
+.Fakesearchbar{
+    background-color: 00ffaa;
+    width: 50%;
+    height: 75px;
+    margin: -80px 0px 0px 500px;
+}
+.lll{
+    font-size: 30px;
+}
+
+.Tab{
+
+width: 60%;
+height: 100px;
+display: grid;
+grid-column: 3;
+
+
+}
+.box3{
+   
+
+    width: 250px;
+    height: 250px;
+    grid-column: 1;
+    
+
+}
+
+.box4{
+
+
+    width: 250px;
+    height: 250px;
+    grid-column: 2;
+ 
+}
+.box5{
+
+
+    width: 250px;
+    height: 250px;
+    grid-column: 3;
+  
+}
+
+.FontHAHA{
+    font-family: Roboto;
+}
+
+.Button{
+    
+   font-family: Roboto;
+   text-align: left;
+   font-size: 29px;
+    width: 100%;
+    height: 75px;
+
+    border: solid;
+
+}
+
+.Button:hover{
+    background-color: rgb(168, 168, 168);
+}
+.Button:active{
+    background-color: rgb(255, 255, 255);
+}
+.form-control{
+    width: 500px;
+    height: 50px;
+    padding: 0px 0px 25px 0px;
+    border-radius: 20px
+}
